@@ -19,7 +19,7 @@ msgstr ""
 
 #: /usr/bin/faugus-proton-manager:72
 msgid "Faugus Proton Manager"
-msgstr "Faugus Gestor de GE-Proton"
+msgstr "Faugus Gestor de Proton"
 
 #: /usr/bin/faugus-proton-manager:267 /usr/bin/faugus-proton-manager:414
 #: /usr/bin/faugus-proton-manager:474
@@ -33,15 +33,15 @@ msgstr "Descargar"
 
 #: /usr/bin/faugus-proton-manager:351
 msgid "Downloading..."
-msgstr "Descargando…"
+msgstr "Descargando..."
 
 #: /usr/bin/faugus-proton-manager:353
 msgid "Downloading %s..."
-msgstr "Descargando…"
+msgstr "Descargando %s..."
 
 #: /usr/bin/faugus-proton-manager:380 /usr/bin/faugus-proton-manager:430
 msgid "Extracting %s..."
-msgstr "Extrayendo…"
+msgstr "Extrayendo %s..."
 
 #: /usr/bin/faugus-proton-manager:421
 msgid "Error during download"
@@ -49,7 +49,7 @@ msgstr "Error durante la descarga"
 
 #: /usr/bin/faugus-proton-manager:428
 msgid "Extracting..."
-msgstr "Extrayendo…"
+msgstr "Extrayendo..."
 
 #: /usr/bin/faugus-proton-manager:480
 msgid "Error during extraction"

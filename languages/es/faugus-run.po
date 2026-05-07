@@ -19,7 +19,7 @@ msgstr ""
 
 #: /usr/bin/faugus-run:132
 msgid "Starting Steam game..."
-msgstr "Extrayendo Steam Runtime…"
+msgstr "Iniciando juego de Steam..."
 
 #: /usr/bin/faugus-run:359
 msgid "Are you enjoying Faugus Launcher?"
@@ -43,7 +43,7 @@ msgstr "Error de conexión a internet."
 
 #: /usr/bin/faugus-run:446
 msgid "%s was not found."
-msgstr "{path} no encontrado."
+msgstr "%s no fue encontrado."
 
 #: /usr/bin/faugus-run:450
 msgid "Please install it or use another Proton version."
@@ -51,7 +51,7 @@ msgstr "Por favor, instálalo o usa otra versión de Proton."
 
 #: /usr/bin/faugus-run:457 /usr/bin/faugus-run:697
 msgid "Ok"
-msgstr "Ok"
+msgstr "Aceptar"
 
 #: /usr/bin/faugus-run:599
 msgid "Components are up to date"
@@ -63,15 +63,15 @@ msgstr "Actualizando"
 
 #: /usr/bin/faugus-run:623
 msgid "Downloading"
-msgstr "Descargando GE-Proton…"
+msgstr "Descargando"
 
 #: /usr/bin/faugus-run:625
 msgid "Extracting"
-msgstr "Extrayendo GE-Proton…"
+msgstr "Extrayendo"
 
 #: /usr/bin/faugus-run:631
 msgid "is up to date"
-msgstr "GE-Proton está actualizado"
+msgstr "está actualizado"
 
 #: /usr/bin/faugus-run:694
 msgid "The keys and values were successfully added to the registry."
